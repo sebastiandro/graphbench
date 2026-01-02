@@ -31,7 +31,7 @@ For using the optimization module ```graphbench-lib[tuning]```, it needs to be i
 Please make sure to install GraphBench before running the benchmark for the best results. 
 Alternatively, one can also install from source:
 
-```
+```bash
 git clone https://github.com/graphbench/package
 cd package
 pip install -e . 
@@ -57,7 +57,7 @@ Optionally, SMAC3 is used for the optimization module.
 
 The package can be easily used to get selected datasets from the GraphBench tasks:
 
-```
+```python
 import graphbench
 Loader = graphbench.Loader(root, dataset_name)
 datasets = Loader.load()
@@ -65,7 +65,7 @@ datasets = Loader.load()
 
 Furthermore, standardized evaluation metrics can be obtained using the following methods:
 
-```
+```python
 Evaluator = graphbench.Evaluator(metric_name)
 metric_results = Evaluator.evaluate()
 ```
@@ -84,7 +84,7 @@ In order to use all datasets of a domain easily, each domain corresponds to one 
 
 Note that for algorithmic reasoning, the download always includes all datasets for a given task. We plan to change this in the future. 
 
-For a complete list of the datasets, see the accompanying [website](https://graphbench.io) or the ```datasets.csv``` file. The corresponding metrics are in the ```master.csv``` file.
+For a complete list of the datasets, see the accompanying [website](https://graphbench.github.io/website) or the ```datasets.csv``` file. The corresponding metrics are in the ```master.csv``` file.
 
 ## Citing GraphBench:
 
